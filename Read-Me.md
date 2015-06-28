@@ -43,12 +43,12 @@
 
     `-(id)initPrivate`
     `{`
-        `self= [super init];`
-        `if (self)`
-        `{`
+        self= [super init];
+        if (self)
+        {
 
-        `}`
-        `return self;`
+        }
+        return self;
     `}`
 
  `static CoreDataManager *_sharedInstance;`
