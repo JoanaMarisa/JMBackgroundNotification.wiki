@@ -1,4 +1,3 @@
-[file:///Users/JoanaMarisa/Desktop/cod3.png](file:///Users/JoanaMarisa/Desktop/cod3.png)# JMBackgroundNotification
 
 ##Features Includes
 
@@ -30,40 +29,4 @@
 - Código 2 – Código responsável por retornar o valor da BOOL
 
 
-- Na versão final da aplicação, este padrão não se encontra aplicado para esta verificação pois, o método - (void)locationManager:(CLLocationManager *)manager didDetermineState:(CLRegionState)state forRegion:(CLRegion *)region foi implementado. Este método é responsável por determinar as transições do dispositivo móvel para dentro ou fora da região quando a aplicação não se encontra em execução. Quando isto acontece, a aplicação torna-se ativa momentaneamente, é invocado o método delegate e é enviada uma notificação local com a mensagem respetiva, caso a aplicação não esteja. No entanto, a classe CoreDataManager utiliza este padrão porque só se deve inicializar uma vez o conteúdo da base de dados local. O excerto de Código 3, é utilizado para todas as classes que implementem o padrão Singleton para que apenas seja criada uma instância dessa classe e que a mesma seja partilhada em todo o código do projeto. É definida uma variável estática _sharedInstance, que é inicializada uma e uma só vez no método +(CoreDataManager *)sharedInstance;. Sempre que for necessário fazer a referência a esta classe faz-se como ilustrado anteriormente no Código 1 e Código 2.
-
-
-
-    `#pragma mark - Singleton`
-
-    `-(id)init`
-    `{`
-         `@throw @"";`
-    `}`
-
-    `-(id)initPrivate`
-    `{`
-        self= [super init];
-        if (self)
-        {
-
-        }
-        return self;
-    `}`
-
- `static CoreDataManager *_sharedInstance;`
-
- `+(CoreDataManager *)sharedInstance`
- `{`
-       `@synchronized(self) `
-       `{`
-         `if( _sharedInstance == nil ) `
-         `{`
-           `_sharedInstance = [[CoreDataManager alloc ] initPrivate ]; `
-         `}`
-       `}`
-       `return _sharedInstance;`
- `}`
-
-- Código 3 – Excerto de código relativo à implementação do padrão Singleton.
-
+- Na versão final da aplicação, este padrão não se encontra aplicado para esta verificação pois, o método - (void)locationManager:(CLLocationManager *)manager didDetermineState:(CLRegionState)state forRegion:(CLRegion *)region foi implementado. Este método é responsável por determinar as transições do dispositivo móvel para dentro ou fora da região quando a aplicação não se encontra em execução. Quando isto acontece, a aplicação torna-se ativa momentaneamente, é invocado o método delegate e é enviada uma notificação local com a mensagem respetiva, caso a aplicação não esteja. No entanto, a classe CoreDataManager utiliza este padrão porque só se deve inicializar uma vez o conteúdo da base de dados local.
