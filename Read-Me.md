@@ -1,4 +1,4 @@
-# JMBackgroundNotification
+[file:///Users/JoanaMarisa/Desktop/cod3.png](file:///Users/JoanaMarisa/Desktop/cod3.png)# JMBackgroundNotification
 
 ##Features Includes
 
@@ -34,22 +34,22 @@
 
 
 
-> > `#pragma mark - Singleton`
+    `#pragma mark - Singleton`
 
     `-(id)init`
     `{`
          `@throw @"";`
     `}`
 
- `-(id)initPrivate`
- `{`
-       `self= [super init];`
-       `if (self)`
-       `{`
+    `-(id)initPrivate`
+    `{`
+        `self= [super init];`
+        `if (self)`
+        `{`
 
-       `}`
-       `return self;`
- `}`
+        `}`
+        `return self;`
+    `}`
 
  `static CoreDataManager *_sharedInstance;`
 
